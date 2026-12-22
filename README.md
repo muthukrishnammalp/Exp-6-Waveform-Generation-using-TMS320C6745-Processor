@@ -9,7 +9,7 @@
   c. Square Waveform
 
 # Software REQUIRED: 
-
+.
   PC Installed with CC V4
 CCS v4
 TMS320C6745 KIT
